@@ -76,6 +76,7 @@ def decision_badge(decision: str) -> str:
         return '<span class="badge-allow">ALLOW</span>'
     if decision == SecurityDecisionType.ASK.value:
         return '<span class="badge-ask">ASK</span>'
+        
     return '<span class="badge-block">BLOCK</span>'
 
 
