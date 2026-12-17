@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+agentshield.db
+.env
