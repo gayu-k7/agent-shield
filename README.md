@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AgentShield
 
 **AgentShield** is an action-level security layer for AI agents. It interprets natural-language user requests (using Google Gemini API or deterministic Demo Mode), converts them into structured tool proposals, validates user intent and permissions in an independent Python security engine, enforces human-in-the-loop approval for sensitive operations, and logs every action in SQLite.
@@ -72,3 +73,7 @@ python -m streamlit run app.py
 ```
 
 The SQLite database (`agentshield.db`) initializes automatically on startup with default policies and virtual sandbox files.
+=======
+# agent-shield
+A security layer for AI agents that makes sure they only perform actions requested by the user. It checks permissions, prevents unauthorized actions, and protects against prompt injection attacks.
+>>>>>>> 4b1c678b7f4bcd5f5dd9d93f4a5641c575298174
